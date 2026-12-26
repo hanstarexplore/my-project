@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <!-- 让页面在手机上按屏幕宽度显示，这是移动端适配的第一步 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>课程任务提醒</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>课程任务提醒</h1>
+    <p class="subtitle">一个最简易的 App：添加任务、标记完成、数据保存在本机浏览器里。</p>
+
+    <!-- 输入区：任务名 + 截止时间 + 添加按钮 -->
+    <section class="add-box">
+      <input id="taskName" type="text" placeholder="例如：实验7-向函数传递结构体" />
+      <input id="taskDeadline" type="datetime-local" />
+      <button id="addBtn" type="button">添加任务</button>
+    </section>
+
+    <!-- 统计区：由 app.js 动态填写 -->
+    <p id="summary" class="summary"></p>
+
+    <!-- 任务列表：由 app.js 动态生成 -->
+    <ul id="taskList" class="task-list"></ul>
+
+    <p id="emptyTip" class="empty">还没有任务，先添加一个吧。</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
